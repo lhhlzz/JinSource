@@ -19,7 +19,7 @@
       <div class="intro">
         <div class="eyebrow">LHHLZZ <span>/</span> JINSB SOURCES</div>
         <h1>jinsb 中文插件源</h1>
-        <p class="lead">自定义状态栏、Dock 和按键操作。<br>查看 DuoBar Ring 双卡版和社区插件的中文设置。</p>
+        <p class="lead">自定义状态栏时钟、Dock 和按键操作。<br>查看 DuoBar Ring 双卡版和社区插件的中文设置。</p>
         <div id="online" hidden>
           <label for="address">订阅地址</label>
           <div class="urlbox">
@@ -69,6 +69,7 @@
     <section id="catalog">
       <h2>JinSource 原创</h2>
       <div id="ring-test"><article data-package="com.lhhlzz.duobarring.dualsim" id="ring-dual"><div class="card-top"><img alt="" src="icons/com.lhhlzz.duobarring.dualsim.png" width="52" height="52"><div><h3>DuoBar Ring 双卡版</h3><small>自创插件 · v1.1.2</small></div></div><p class="desc">双卡信号分两排显示。灵动岛占用空间时，圆环中央仍按当前网络显示 Wi-Fi 图标或蜂窝制式。系统状态栏指示 VPN 已连接时，环内的 Wi-Fi、4G、LTE、5G 和 5Gᴬ 标记变绿，断开后恢复原色。无法识别制式时显示「—」。请先移除已撤下的 1.0.0，停用其他 DuoBar 和电池样式插件。</p><p class="credit">双卡版作者 lhhlzz · <a href="https://github.com/LoberJailed/Lober26-Source" rel="noreferrer">原作者 Lober26 · DuoBar Ring 1.1.0 ↗</a></p><aside class="install-warning"><strong>安装前请注意</strong>安装会自动启用。已撤下的另一款双卡版 1.0.0 曾有注入后重启的反馈。本版尚未真机验证。</aside><details><summary>设置说明</summary><p>指示器大小（%） · 70–130，步长 5，默认 100</p><p>锁定水平位置 · 默认关闭</p><p>水平偏移（负值向左，正值向右，单位 pt） · -40–40，步长 1，默认 0</p><p>水平偏移在所有模式下生效。锁定后以屏幕右边缘为基准，不再跟随灵动岛。灵动岛展开时可能遮挡指示器。</p><p>跟随灵动岛移动 · 默认开启</p><p>与灵动岛的间距（pt） · 0–16，步长 1，默认 6</p><p>若 iOS 未提供灵动岛边界，间距从网络图标组的起点计算。靠近屏幕边缘时，间距会受可用空间限制。</p><p>显示电量百分比 · 默认开启</p><p>将 LTE 显示为 4G · 默认关闭</p><p>此选项只在识别到 LTE 时将其显示为 4G。无法识别制式时显示「—」。</p><p>指示器大小受状态栏可用空间限制。</p><p><code>com.lhhlzz.duobarring.dualsim</code></p></details></article></div>
+      <div class="cards"><article data-package="com.lhhlzz.clockformat" id="clock-format"><div class="card-top"><img alt="" src="icons/com.lhhlzz.clockformat.png" width="52" height="52"><div><h3>自定义时钟格式</h3><small>自创插件 · v1.0.0</small></div></div><p class="desc">自定义状态栏单行时钟。默认显示时、分、秒，可加入日期、星期或上下午，支持中文和全角标点。请勿与 2nd 等时钟插件同时使用。尚未真机验证。</p><details><summary>设置说明</summary><p>时钟格式 · 默认HH:mm:ss</p><p>24 小时制用 HH，12 小时制用 hh。mm 是分钟，ss 是秒。输入 HH：mm；ss 可显示 18：05；09，输入 a h:mm 可显示下午 6:05。</p><p>YYYY 是四位年，YY 是两位年。2026 年用 YY：mm；ss 会显示 26：05；09。MM 是月，dd 是日，E 是星期。可试试 MM/dd HH:mm 或 E HH:mm。</p><p>单写 H、h、M、d、m、s 不补零。a 显示上午或下午，A 显示 AM 或 PM。</p><p>区分大小写，格式和显示结果最多各 20 个字符。输入后点「完成」，清空后点「完成」重置为 HH:mm:ss。格式无效或关闭插件时使用系统时间。状态栏空间有限，建议用短格式。</p><p><code>com.lhhlzz.clockformat</code></p></details></article></div>
     </section>
     <section id="community">
       <h2>社区中文版</h2>
