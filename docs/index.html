@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="由 lhhlzz 维护的 jinsb 中文插件合集。调整时钟颜色、低电量显示和 Dock 图标透明度。首批插件均为测试版，尚未在真机验证。">
+  <meta name="description" content="由 lhhlzz 维护，包含 JinSource 原创插件和 Lober26 Community 中文版。社区插件原作者为 Lober26，上游仓库 https://github.com/LoberJailed/Lober26-Source 。本地整理版尚未在真机验证。">
   <title>JinSource 中文插件源</title>
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="site.css">
@@ -13,14 +13,14 @@
 <body>
   <header class="wrap">
     <a class="brand" href="#source"><img src="icon.png" width="36" height="36" alt="">JinSource</a>
-    <nav aria-label="主要导航"><a href="#catalog">插件列表</a><a href="#guide">添加指南</a></nav>
+    <nav aria-label="主要导航"><a href="#catalog">原创</a><a href="#community">社区</a><a href="#guide">指南</a></nav>
   </header>
   <main class="wrap">
     <section class="hero" id="source">
       <div class="intro">
         <div class="eyebrow">LHHLZZ <span>/</span> JINSB SOURCES</div>
         <h1>jinsb 中文插件源</h1>
-        <p class="lead">为状态栏和 Dock 换个样子。<br>在下方预览效果，再到 jinsb 添加喜欢的插件。</p>
+        <p class="lead">为状态栏和 Dock 换个样子。<br>预览原创插件，或查看 Lober26 社区插件的中文设置。</p>
         <div id="online" hidden>
           <label for="address">订阅地址</label>
           <div class="urlbox">
@@ -68,12 +68,21 @@
       </div>
     </section>
     <section id="catalog">
-      <div class="line"><h2>插件预览</h2><button id="reset" type="button" class="plain" hidden>重置预览</button></div>
-      <p class="sub">以下均为测试版，尚未在真机验证。调整预览只影响本页示意图。</p>
-      <div class="cards"><article><div class="card-top"><img alt="" src="icons/com.lhhlzz.clocktint.png" width="52" height="52"><div><h3>时钟着色</h3><small>状态栏 · v0.1.0</small></div></div><p class="desc">为状态栏的单行时钟换上喜欢的颜色，保留原有字体和时间格式。</p><form class="demo" aria-label="时钟颜色预览"><div class="demo-title">时钟颜色<output>蓝色</output></div><div class="swatches"><label title="蓝色"><input type="radio" name="color" aria-label="蓝色" data-pref="color" value="蓝色" style="--shade:#2274ee" checked></label><label title="青色"><input type="radio" name="color" aria-label="青色" data-pref="color" value="青色" style="--shade:#039b99"></label><label title="橙色"><input type="radio" name="color" aria-label="橙色" data-pref="color" value="橙色" style="--shade:#e77821"></label><label title="紫色"><input type="radio" name="color" aria-label="紫色" data-pref="color" value="紫色" style="--shade:#9356e2"></label><label title="粉色"><input type="radio" name="color" aria-label="粉色" data-pref="color" value="粉色" style="--shade:#e8468b"></label></div></form><details><summary>设置说明</summary><p>时钟颜色 · 蓝色、青色、橙色、紫色、粉色，默认蓝色</p><p>仅匹配单行时间。切换应用后，颜色可能需要几秒钟才会更新。在活动会话中关闭插件时会尝试恢复原色。</p><p><code>com.lhhlzz.clocktint</code></p></details></article>
-<article><div class="card-top"><img alt="" src="icons/com.lhhlzz.dockopacity.png" width="52" height="52"><div><h3>Dock 图标透明度</h3><small>主屏幕 · v0.1.0</small></div></div><p class="desc">调淡 Dock 中的图标和角标，保留底板、图标间距和原有布局。</p><form class="demo" aria-label="透明度（%）预览"><div class="demo-title">透明度（%）<output>20%</output></div><input type="range" data-pref="transparency" aria-label="透明度（%）" min="0" max="60" step="5" value="20"></form><details><summary>设置说明</summary><p>透明度（%） · 0–60，步长 5，默认 20</p><p>0% 为完全不透明，数值越大，图标越淡。遇到系统动画或其他插件已调整透明度时，会保留原有设置。</p><p><code>com.lhhlzz.dockopacity</code></p></details></article>
-<article><div class="card-top"><img alt="" src="icons/com.lhhlzz.lowbattery.png" width="52" height="52"><div><h3>低电量百分比</h3><small>状态栏 · v0.1.0</small></div></div><p class="desc">电量降至设定值时，尝试在状态栏电池图标中显示百分比。电量回升后尝试恢复原样。</p><form class="demo" aria-label="显示阈值（%）预览"><div class="demo-title">显示阈值（%）<output>25%</output></div><input type="range" data-pref="threshold" aria-label="显示阈值（%）" min="10" max="50" step="5" value="25"></form><details><summary>设置说明</summary><p>显示阈值（%） · 10–50，步长 5，默认 25</p><p>若系统已显示电量百分比，插件会保留原来的显示。请避免同时使用其他电池样式插件。不支持所需接口时不会改动显示。</p><p><code>com.lhhlzz.lowbattery</code></p></details></article></div>
+      <div class="line"><h2>JinSource 原创</h2><button id="reset" type="button" class="plain" hidden>重置预览</button></div>
+      <p class="sub">作者 lhhlzz · 测试版，尚未在真机验证。调整预览只影响本页示意图。</p>
+      <div class="cards"><article data-package="com.lhhlzz.clocktint"><div class="card-top"><img alt="" src="icons/com.lhhlzz.clocktint.png" width="52" height="52"><div><h3>时钟着色</h3><small>状态栏 · v0.1.0</small></div></div><p class="desc">为状态栏的单行时钟换上喜欢的颜色，保留原有字体和时间格式。</p><form class="demo" aria-label="时钟颜色预览"><div class="demo-title">时钟颜色<output>蓝色</output></div><div class="swatches"><label title="蓝色"><input type="radio" name="color" aria-label="蓝色" data-pref="color" value="蓝色" style="--shade:#2274ee" checked></label><label title="青色"><input type="radio" name="color" aria-label="青色" data-pref="color" value="青色" style="--shade:#039b99"></label><label title="橙色"><input type="radio" name="color" aria-label="橙色" data-pref="color" value="橙色" style="--shade:#e77821"></label><label title="紫色"><input type="radio" name="color" aria-label="紫色" data-pref="color" value="紫色" style="--shade:#9356e2"></label><label title="粉色"><input type="radio" name="color" aria-label="粉色" data-pref="color" value="粉色" style="--shade:#e8468b"></label></div></form><details><summary>设置说明</summary><p>时钟颜色 · 蓝色、青色、橙色、紫色、粉色，默认蓝色</p><p>仅匹配单行时间。切换应用后，颜色可能需要几秒钟才会更新。在活动会话中关闭插件时会尝试恢复原色。</p><p><code>com.lhhlzz.clocktint</code></p></details></article>
+<article data-package="com.lhhlzz.dockopacity"><div class="card-top"><img alt="" src="icons/com.lhhlzz.dockopacity.png" width="52" height="52"><div><h3>Dock 图标透明度</h3><small>主屏幕 · v0.1.0</small></div></div><p class="desc">调淡 Dock 中的图标和角标，保留底板、图标间距和原有布局。</p><form class="demo" aria-label="透明度（%）预览"><div class="demo-title">透明度（%）<output>20%</output></div><input type="range" data-pref="transparency" aria-label="透明度（%）" min="0" max="60" step="5" value="20"></form><details><summary>设置说明</summary><p>透明度（%） · 0–60，步长 5，默认 20</p><p>0% 为完全不透明，数值越大，图标越淡。遇到系统动画或其他插件已调整透明度时，会保留原有设置。</p><p><code>com.lhhlzz.dockopacity</code></p></details></article>
+<article data-package="com.lhhlzz.lowbattery"><div class="card-top"><img alt="" src="icons/com.lhhlzz.lowbattery.png" width="52" height="52"><div><h3>低电量百分比</h3><small>状态栏 · v0.1.0</small></div></div><p class="desc">电量降至设定值时，尝试在状态栏电池图标中显示百分比。电量回升后尝试恢复原样。</p><form class="demo" aria-label="显示阈值（%）预览"><div class="demo-title">显示阈值（%）<output>25%</output></div><input type="range" data-pref="threshold" aria-label="显示阈值（%）" min="10" max="50" step="5" value="25"></form><details><summary>设置说明</summary><p>显示阈值（%） · 10–50，步长 5，默认 25</p><p>若系统已显示电量百分比，插件会保留原来的显示。请避免同时使用其他电池样式插件。不支持所需接口时不会改动显示。</p><p><code>com.lhhlzz.lowbattery</code></p></details></article></div>
       <noscript>交互预览需要 JavaScript。源文件和插件说明可直接打开。</noscript>
+    </section>
+    <section id="community">
+      <h2>Lober26 Community</h2>
+      <p class="sub">原作者 Lober26 · <a href="https://github.com/LoberJailed/Lober26-Source" rel="noreferrer">LoberJailed/Lober26-Source ↗</a> · <a href="https://github.com/LoberJailed/Lober26-Source/blob/1af4d4702977a9449444ce726a04f05388d94ae6/stable.json" rel="noreferrer">源文件 1af4d47 ↗</a></p>
+      <p class="sub">JinSource 提供中文说明、设置翻译和新图标。脚本与上游一致，本地未运行或在真机验证。所核对的材料中未见明确的再分发许可。</p>
+      <div class="cards"><article data-package="com.lober26.duobar.ring"><div class="card-top"><img alt="" src="icons/com.lober26.duobar.ring.png" width="52" height="52"><div><h3>DuoBar Ring</h3><small>状态栏 · v1.1.0</small></div></div><p class="desc">在状态栏右侧用圆环显示电量，中央显示 Wi-Fi 或网络制式，下方四点表示蜂窝信号。可调整与灵动岛的间距。设计灵感来自 34306 的 DuoBar。两种样式请只启用一种。</p><p class="credit">原作者 Lober26 · <a href="https://github.com/LoberJailed/Lober26-Source" rel="noreferrer">上游仓库 ↗</a></p><details><summary>设置说明</summary><p>指示器大小（%） · 70–130，步长 5，默认 100</p><p>锁定水平位置 · 默认关闭</p><p>水平偏移（负值向左，正值向右，单位 pt） · -40–40，步长 1，默认 0</p><p>水平偏移在所有模式下生效。锁定后以屏幕右边缘为基准，不再跟随灵动岛。灵动岛展开时可能遮挡指示器。</p><p>跟随灵动岛移动 · 默认开启</p><p>与灵动岛的间距（pt） · 0–16，步长 1，默认 6</p><p>若 iOS 未提供灵动岛边界，间距从网络图标组的起点计算。靠近屏幕边缘时，间距会受可用空间限制。</p><p>显示电量百分比 · 默认开启</p><p>将 LTE 显示为 4G · 默认关闭</p><p>此选项只改变文字。没有 Wi-Fi 且无法获取网络制式时，只要有蜂窝信号，就可能显示 LTE 或 4G。</p><p>指示器大小受状态栏可用空间限制。</p><p><code>com.lober26.duobar.ring</code></p></details></article>
+<article data-package="com.lober26.duobar.capsule"><div class="card-top"><img alt="" src="icons/com.lober26.duobar.capsule.png" width="52" height="52"><div><h3>DuoBar Capsule</h3><small>状态栏 · v1.1.0</small></div></div><p class="desc">在状态栏右侧用胶囊显示电量和 Wi-Fi 或网络制式，下方四点表示蜂窝信号。可调整与灵动岛的间距。设计灵感来自 34306 的 DuoBar。两种样式请只启用一种。</p><p class="credit">原作者 Lober26 · <a href="https://github.com/LoberJailed/Lober26-Source" rel="noreferrer">上游仓库 ↗</a></p><details><summary>设置说明</summary><p>指示器大小（%） · 70–130，步长 5，默认 100</p><p>锁定水平位置 · 默认关闭</p><p>水平偏移（负值向左，正值向右，单位 pt） · -40–40，步长 1，默认 0</p><p>水平偏移在所有模式下生效。锁定后以屏幕右边缘为基准，不再跟随灵动岛。灵动岛展开时可能遮挡指示器。</p><p>跟随灵动岛移动 · 默认开启</p><p>与灵动岛的间距（pt） · 0–16，步长 1，默认 6</p><p>若 iOS 未提供灵动岛边界，间距从网络图标组的起点计算。靠近屏幕边缘时，间距会受可用空间限制。</p><p>显示电量百分比 · 默认开启</p><p>将 LTE 显示为 4G · 默认关闭</p><p>此选项只改变文字。没有 Wi-Fi 且无法获取网络制式时，只要有蜂窝信号，就可能显示 LTE 或 4G。</p><p>指示器大小受状态栏可用空间限制。</p><p><code>com.lober26.duobar.capsule</code></p></details></article>
+<article data-package="com.lober26.clockfix"><div class="card-top"><img alt="" src="icons/com.lober26.clockfix.png" width="52" height="52"><div><h3>2nd Clock Fix</h3><small>状态栏 · v1.0.0</small></div></div><p class="desc">切换应用时保持 2nd 双行时钟的时间和日期字号不变。请先启用 2nd，再将本插件的时间字号、日期字号分别设为与 2nd 的对应值一致。</p><p class="credit">原作者 Lober26 · <a href="https://github.com/LoberJailed/Lober26-Source" rel="noreferrer">上游仓库 ↗</a></p><details><summary>设置说明</summary><p>时间字号 · 8–24，步长 0.5，默认 15</p><p>日期字号 · 5–16，步长 0.5，默认 8</p><p><code>com.lober26.clockfix</code></p></details></article>
+<article data-package="com.lober26.dockplus"><div class="card-top"><img alt="" src="icons/com.lober26.dockplus.png" width="52" height="52"><div><h3>DockPlus</h3><small>主屏幕 · v0.1.1</small></div></div><p class="desc">将 iOS 原生 Dock 调整为 4–8 个位置，间距由 SpringBoard 计算。测试版（Beta），第五个图标的拖放修复尚待 iPhone 验证。</p><p class="credit">原作者 Lober26 · <a href="https://github.com/LoberJailed/Lober26-Source" rel="noreferrer">上游仓库 ↗</a></p><details><summary>设置说明</summary><p>Dock 图标数量 · 4–8，步长 1，默认 5</p><p>图标大小（%） · 50–120，步长 5，默认 100</p><p>图标大小受可用空间限制。减少位置前先移出多余图标，停用前最多保留四个。请先关闭 Dock5 和其他修改 Dock 布局的插件。</p><p><code>com.lober26.dockplus</code></p></details></article></div>
     </section>
     <section id="guide">
       <h2>添加指南</h2>
@@ -82,7 +91,9 @@
         <li><strong>添加到 jinsb</strong>进入「Sources」，点右上角的「＋」，粘贴地址并确认。核对源名称和插件说明。</li>
         <li><strong>逐个试用</strong>安装可能立即启用插件。在「Tweaks」中调整设置，退出会话前先关闭插件、确认外观恢复。</li>
       </ol>
-      <details><summary>已添加源，为什么效果没有变化？</summary><p>添加源只更新目录。请确认已安装对应插件，且 jinsb 会话处于活动状态。时钟需为单行时间，Dock 需使用兼容布局，电量插件需达到阈值。请先停用其他修改同一位置的插件。</p></details>
+      <details><summary>已添加上游源，切换中文时要注意什么？</summary><p>社区插件沿用原包 ID 和版本，不要在不同源重复安装。同版本可能不会提示更新。请先记录设置，停用插件，再从选定的语言源重新安装。</p></details>
+      <details><summary>哪些插件不宜一起使用？</summary><p>DuoBar 的环形与胶囊只能启用一种，建议先停用其他电池样式插件。2nd Clock Fix 需搭配 2nd 双行时钟，「时钟着色」仅匹配单行时间。使用 DockPlus 前请关闭 Dock5 等布局插件。缩容前移出多余图标，停用前最多保留四个。</p></details>
+      <details><summary>已添加源，为什么效果没有变化？</summary><p>添加源只更新目录。请确认已安装对应插件，且 jinsb 会话处于活动状态。DuoBar 需要兼容的可见状态栏，灵动岛展开时可能遮挡固定的面板。LTE 与 4G 标记只影响文字，不能判断移动数据是否开启。</p></details>
       <details><summary>如何移除插件？</summary><p>先在「Tweaks」停用并检查是否恢复，再到插件详情中选择「Remove」。只删除订阅源不会卸载已经安装的插件。</p></details>
     </section>
   </main>
