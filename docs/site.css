@@ -59,7 +59,7 @@ h1 {font-size:clamp(32px,4.5vw,54px);letter-spacing:-.04em;line-height:1.24;marg
 .dock {background:#ffffff50;bottom:12px;left:9px;right:9px;padding:8px 10px;border:1px solid #fff5;border-radius:15px}
 #icons {display:flex;justify-content:space-between;opacity:.8}
 #icons svg {width:30px}
-#catalog,#community,#guide {margin-top:38px}
+#catalog,#ring-test,#community,#guide {margin-top:38px}
 h2 {font-size:25px;line-height:1.3;letter-spacing:-.04em}
 .sub,.plain,footer,.card-top small {color:var(--muted);font-size:14px}
 .plain {color:var(--accent);font-weight:550}
@@ -73,7 +73,12 @@ h3 {font-size:18px;line-height:1.45}
 #community .cards {grid-template-columns:repeat(2,minmax(0,1fr))}
 #community .sub {margin-top:9px}
 .credit {color:var(--muted);font-size:14px;margin:12px 0}
-#community a {color:var(--accent);overflow-wrap:anywhere}
+#community a,#ring-test a {color:var(--accent);overflow-wrap:anywhere}
+#ring-test article {margin-top:20px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:24px}
+#ring-test .desc {min-height:0}
+#ring-test details {grid-column:1/-1}
+.install-warning {grid-column:2;grid-row:1/4;align-self:start;margin-bottom:16px;padding:14px 17px;border-left:4px solid #d98916;border-radius:8px;background:#fff4dc;color:#63410a;font-size:14px}
+.install-warning strong {color:inherit}
 .demo {margin:15px 0}
 .demo-title {font-size:14px;font-weight:550}
 output {color:var(--accent)}
@@ -118,7 +123,8 @@ footer {min-height:92px}
   .hint {font-size:12px}
   .actions {margin-top:19px;gap:15px;flex-wrap:wrap}
   .button {padding-inline:15px}
-  #catalog,#community,#guide {margin-top:25px}
+  #catalog,#ring-test,#community,#guide {margin-top:25px}
+  #ring-test article {display:block}
   h2 {font-size:22px}
   article,#guide {padding:20px}
   .desc {min-height:0}
@@ -133,6 +139,7 @@ footer {min-height:92px}
 }
 @media(prefers-color-scheme:dark) {
   :root {--page:#0c1120;--ink:#f1f5ff;--muted:#abbad4;--line:#303e5b;--card:#151e32;--accent:#9bb7ff;--soft:#25375c}
+  .install-warning {background:#3b2e19;color:#ffe4a8}
   .secondary:hover {color:#0d37a5}
 }
 @media(prefers-reduced-motion:reduce) { * {transition:none!important} }
