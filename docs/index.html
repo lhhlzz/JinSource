@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="由 lhhlzz 维护的 jinsb 中文插件合集。调整时钟颜色、低电量显示和 Dock 图标透明度。首批插件均为测试版，尚未在真机验证。">
+  <title>JinSource 中文插件源</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#source"><img src="icon.png" width="36" height="36" alt="">JinSource</a>
+    <nav aria-label="主要导航"><a href="#catalog">插件列表</a><a href="#guide">添加指南</a></nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" id="source">
+      <div class="intro">
+        <div class="eyebrow">LHHLZZ <span>/</span> JINSB SOURCES</div>
+        <h1>jinsb 中文插件源</h1>
+        <p class="lead">为状态栏和 Dock 换个样子。<br>在下方预览效果，再到 jinsb 添加喜欢的插件。</p>
+        <div id="online" hidden>
+          <label for="address">订阅地址</label>
+          <div class="urlbox">
+            <input id="address" spellcheck="false" readonly>
+            <button id="copy" type="button">复制地址</button>
+          </div>
+          <span id="feedback" role="status"></span>
+        </div>
+        <div id="offline">
+          <div class="actions">
+            <a class="button" href="stable.json" download="stable.json"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>下载源文件</a>
+            <a class="secondary" href="stable.json">查看 JSON <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hint">本地预览 · 部署到 HTTPS 站点后可复制订阅地址</p>
+        </div>
+      </div>
+      <div class="art" role="img" aria-label="模拟主屏幕，展示时钟颜色、电池百分比和 Dock 图标透明度">
+        <div class="orbit"></div>
+        <div class="phone">
+          <div class="display">
+            <svg class="wall" viewBox="0 0 184 310" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#eefaff"/><stop offset=".5" stop-color="#8fd7ff"/><stop offset="1" stop-color="#fbf4ec"/></linearGradient>
+                <linearGradient id="hill" x1="0" y1=".3" x2="1" y2=".7"><stop stop-color="#aabaff"/><stop offset=".55" stop-color="#506fe6"/><stop offset="1" stop-color="#6674ff"/></linearGradient>
+                <linearGradient id="water" x1=".7" y1="0" x2=".25" y2="1"><stop stop-color="#78ebff"/><stop offset=".6" stop-color="#2776e7"/><stop offset="1" stop-color="#213dcd"/></linearGradient>
+                <linearGradient id="near" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#4255db"/><stop offset="1" stop-color="#081665"/></linearGradient>
+              </defs>
+              <rect width="184" height="310" fill="url(#sky)"/>
+              <circle cx="118" cy="98" r="31" fill="#fff9e7"/>
+              <path fill="#e7f4ff" d="M0 84Q27 110 65 113T146 144L184 144V220H0Z"/>
+              <path fill="url(#hill)" d="M0 93C53 97 71 152 184 136V215H0Z"/>
+              <path fill="url(#water)" d="M184 101C147 114 146 147 68 158S14 211 0 202V310H184Z"/>
+              <path fill="url(#near)" d="M0 140C16 183 62 166 113 191S173 193 184 197V310H0Z"/>
+              <path fill="#101d79" d="M0 267C47 207 131 238 184 158V310H0Z"/>
+            </svg>
+            <div class="status"><b id="clock">9:41</b><i></i><div class="meter"><em></em><span id="charge">22</span></div></div>
+            <div class="dock"><div id="icons">
+              <svg viewBox="0 0 28 28"><rect width="28" height="28" rx="7" fill="#27c770"/><path d="M7 14c0-8 14-8 14 0 0 4-4 6-8 6l-4 2 1-4q-3-2-3-4" fill="white"/></svg>
+              <svg viewBox="0 0 28 28"><rect width="28" height="28" rx="7" fill="#409aff"/><path d="M5 8h18v12H5z" fill="white"/><path d="m5 8 9 7 9-7" fill="none" stroke="#409aff" stroke-width="1.5"/></svg>
+              <svg viewBox="0 0 28 28"><rect width="28" height="28" rx="7" fill="#fafbff"/><circle cx="14" cy="14" r="8" fill="#54adff"/><path d="m19 8-3 8-8 4 4-9Z" fill="#fff"/><path d="m19 8-3 8-4-5Z" fill="#fa5353"/></svg>
+              <svg viewBox="0 0 28 28"><rect width="28" height="28" rx="7" fill="#ff6f68"/><path d="M8 13v3m4-8v12m4-10v8m4-6v4" stroke="#fff" stroke-linecap="round" stroke-width="2"/></svg>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="catalog">
+      <div class="line"><h2>插件预览</h2><button id="reset" type="button" class="plain" hidden>重置预览</button></div>
+      <p class="sub">以下均为测试版，尚未在真机验证。调整预览只影响本页示意图。</p>
+      <div class="cards"><article><div class="card-top"><img alt="" src="icons/com.lhhlzz.clocktint.png" width="52" height="52"><div><h3>时钟着色</h3><small>状态栏 · v0.1.0</small></div></div><p class="desc">为状态栏的单行时钟换上喜欢的颜色，保留原有字体和时间格式。</p><form class="demo" aria-label="时钟颜色预览"><div class="demo-title">时钟颜色<output>蓝色</output></div><div class="swatches"><label title="蓝色"><input type="radio" name="color" aria-label="蓝色" data-pref="color" value="蓝色" style="--shade:#2274ee" checked></label><label title="青色"><input type="radio" name="color" aria-label="青色" data-pref="color" value="青色" style="--shade:#039b99"></label><label title="橙色"><input type="radio" name="color" aria-label="橙色" data-pref="color" value="橙色" style="--shade:#e77821"></label><label title="紫色"><input type="radio" name="color" aria-label="紫色" data-pref="color" value="紫色" style="--shade:#9356e2"></label><label title="粉色"><input type="radio" name="color" aria-label="粉色" data-pref="color" value="粉色" style="--shade:#e8468b"></label></div></form><details><summary>设置说明</summary><p>时钟颜色 · 蓝色、青色、橙色、紫色、粉色，默认蓝色</p><p>仅匹配单行时间。切换应用后，颜色可能需要几秒钟才会更新。在活动会话中关闭插件时会尝试恢复原色。</p><p><code>com.lhhlzz.clocktint</code></p></details></article>
+<article><div class="card-top"><img alt="" src="icons/com.lhhlzz.dockopacity.png" width="52" height="52"><div><h3>Dock 图标透明度</h3><small>主屏幕 · v0.1.0</small></div></div><p class="desc">调淡 Dock 中的图标和角标，保留底板、图标间距和原有布局。</p><form class="demo" aria-label="透明度（%）预览"><div class="demo-title">透明度（%）<output>20%</output></div><input type="range" data-pref="transparency" aria-label="透明度（%）" min="0" max="60" step="5" value="20"></form><details><summary>设置说明</summary><p>透明度（%） · 0–60，步长 5，默认 20</p><p>0% 为完全不透明，数值越大，图标越淡。遇到系统动画或其他插件已调整透明度时，会保留原有设置。</p><p><code>com.lhhlzz.dockopacity</code></p></details></article>
+<article><div class="card-top"><img alt="" src="icons/com.lhhlzz.lowbattery.png" width="52" height="52"><div><h3>低电量百分比</h3><small>状态栏 · v0.1.0</small></div></div><p class="desc">电量降至设定值时，尝试在状态栏电池图标中显示百分比。电量回升后尝试恢复原样。</p><form class="demo" aria-label="显示阈值（%）预览"><div class="demo-title">显示阈值（%）<output>25%</output></div><input type="range" data-pref="threshold" aria-label="显示阈值（%）" min="10" max="50" step="5" value="25"></form><details><summary>设置说明</summary><p>显示阈值（%） · 10–50，步长 5，默认 25</p><p>若系统已显示电量百分比，插件会保留原来的显示。请避免同时使用其他电池样式插件。不支持所需接口时不会改动显示。</p><p><code>com.lhhlzz.lowbattery</code></p></details></article></div>
+      <noscript>交互预览需要 JavaScript。源文件和插件说明可直接打开。</noscript>
+    </section>
+    <section id="guide">
+      <h2>添加指南</h2>
+      <ol>
+        <li><strong>复制源地址</strong>打开已部署的页面，复制以 <code>stable.json</code> 结尾的完整 HTTPS 地址。</li>
+        <li><strong>添加到 jinsb</strong>进入「Sources」，点右上角的「＋」，粘贴地址并确认。核对源名称和插件说明。</li>
+        <li><strong>逐个试用</strong>安装可能立即启用插件。在「Tweaks」中调整设置，退出会话前先关闭插件、确认外观恢复。</li>
+      </ol>
+      <details><summary>已添加源，为什么效果没有变化？</summary><p>添加源只更新目录。请确认已安装对应插件，且 jinsb 会话处于活动状态。时钟需为单行时间，Dock 需使用兼容布局，电量插件需达到阈值。请先停用其他修改同一位置的插件。</p></details>
+      <details><summary>如何移除插件？</summary><p>先在「Tweaks」停用并检查是否恢复，再到插件详情中选择「Remove」。只删除订阅源不会卸载已经安装的插件。</p></details>
+    </section>
+  </main>
+  <footer class="wrap"><span>JinSource · lhhlzz</span><a href="stable.json">源文件 ↗</a></footer>
+</body>
+</html>
