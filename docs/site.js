@@ -5,18 +5,10 @@ const colors = { "蓝色": "#0854ce", "青色": "#007b84", "橙色": "#b94d00", 
 
 function draw() {
   for (const field of document.querySelectorAll("[data-pref]")) {
-    const key = field.dataset.pref;
+    if (field.dataset.pref !== "color" || !field.checked) continue;
     const result = field.closest(".demo").querySelector("output");
-    if (field.type === "radio") {
-      if (!field.checked) continue;
-      result.textContent = field.value;
-      if (key === "color") el("clock").style.color = colors[field.value] || colors["蓝色"];
-    } else {
-      const n = Number(field.value);
-      result.textContent = n + "%";
-      if (key === "threshold") el("charge").hidden = n < 22;
-      if (key === "transparency") el("icons").style.opacity = 1 - n / 100;
-    }
+    result.textContent = field.value;
+    el("clock").style.color = colors[field.value] || colors["蓝色"];
   }
 }
 
