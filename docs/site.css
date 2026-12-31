@@ -63,18 +63,18 @@ h1 {font-size:clamp(32px,4.5vw,54px);letter-spacing:-.04em;line-height:1.24;marg
 h2 {font-size:25px;line-height:1.3;letter-spacing:-.04em}
 .sub,.plain,footer,.card-top small {color:var(--muted);font-size:14px}
 .plain {color:var(--accent);font-weight:550}
-.cards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
-article {display:flex;flex-direction:column;min-width:0;padding:24px;background:var(--card);border:1px solid var(--line);border-radius:21px;box-shadow:0 4px 10px #1e3c7604}
-article details {margin-top:auto}
+.cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px;align-items:start}
+article {padding:24px;background:var(--card);border:1px solid var(--line);border-radius:21px;box-shadow:0 4px 10px #1e3c7604}
 .card-top {gap:14px}
-.card-top img {flex:none;border-radius:13px}
+.card-top img {border-radius:13px}
 h3 {font-size:18px;line-height:1.45}
 .card-top small {font-size:13px}
-.desc {margin:17px 0 15px;color:var(--muted);font-size:15px;overflow-wrap:anywhere}
-.sub {margin-top:9px}
-.credit {color:var(--muted);font-size:14px;margin:0 0 12px}
+.desc {margin:17px 0 0;color:var(--muted);font-size:15px;min-height:5em}
+#community .cards {grid-template-columns:repeat(2,minmax(0,1fr))}
+#community .sub {margin-top:9px}
+.credit {color:var(--muted);font-size:14px;margin:12px 0}
 #community a {color:var(--accent);overflow-wrap:anywhere}
-.demo {margin:0 0 15px}
+.demo {margin:15px 0}
 .demo-title {font-size:14px;font-weight:550}
 output {color:var(--accent)}
 .swatches {gap:6px;min-height:44px}
@@ -98,6 +98,7 @@ li:before {position:absolute;left:0;content:counter(num);height:26px;width:26px;
 strong {display:block;font-size:16px;margin-bottom:5px;color:var(--ink)}
 footer {min-height:92px}
 @media(max-width:960px) {
+  .cards {grid-template-columns:repeat(2,minmax(0,1fr))}
   ol {grid-template-columns:1fr;gap:20px}
 }
 @media(max-width:710px) {
@@ -105,7 +106,7 @@ footer {min-height:92px}
   .brand {font-size:19px;gap:7px}
   .brand img {width:30px;height:30px}
   nav {gap:16px;font-size:14px}
-  .hero,.cards {grid-template-columns:minmax(0,1fr)}
+  .hero,.cards,#community .cards {grid-template-columns:minmax(0,1fr)}
   .hero {border-radius:22px;background:linear-gradient(165deg,#f1f6ff 5%,#dae8ff 55%,#abc1ff)}
   .intro {padding:26px 22px 0}
   h1 {font-size:clamp(27px,7.9vw,40px);margin:10px 0}
@@ -120,6 +121,7 @@ footer {min-height:92px}
   #catalog,#community,#guide {margin-top:25px}
   h2 {font-size:22px}
   article,#guide {padding:20px}
+  .desc {min-height:0}
   footer {min-height:72px}
 }
 @media(max-width:365px) {
