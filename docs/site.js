@@ -1,27 +1,6 @@
 "use strict";
-// 仅控制页面示意图，网页不解析、不运行任何插件脚本。
+// 仅处理订阅地址显示和复制，网页不解析、不运行任何插件脚本。
 const el = id => document.getElementById(id);
-const colors = { "蓝色": "#0854ce", "青色": "#007b84", "橙色": "#b94d00", "紫色": "#7435d2", "粉色": "#be176a" };
-
-function draw() {
-  for (const field of document.querySelectorAll("[data-pref]")) {
-    if (field.dataset.pref !== "color" || !field.checked) continue;
-    const result = field.closest(".demo").querySelector("output");
-    result.textContent = field.value;
-    el("clock").style.color = colors[field.value] || colors["蓝色"];
-  }
-}
-
-for (const form of document.querySelectorAll(".demo")) {
-  form.addEventListener("input", draw);
-  form.addEventListener("submit", event => event.preventDefault());
-}
-el("reset").hidden = !document.querySelector(".demo");
-el("reset").addEventListener("click", () => {
-  for (const form of document.querySelectorAll(".demo")) form.reset();
-  draw();
-});
-draw();
 
 if (location.protocol === "https:" && !["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)) {
   const address = el("address");
